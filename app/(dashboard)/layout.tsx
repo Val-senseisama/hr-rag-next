@@ -69,7 +69,6 @@ export default function DashboardLayout({
     }
   }, [user]);
 
- // const avatar = { initial: '?', bg: '#6b7280', fg: '#ffffff', label: 'Profile' };
   const logout = () => {
     // Clear tokens and redirect
     document.cookie = "x-access-token=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
