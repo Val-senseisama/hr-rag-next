@@ -72,7 +72,7 @@ const nextConfig: NextConfig = {
 
   // Output configuration
   // output: 'standalone', // For Docker deployment - disabled for now
-  outputFileTracingRoot: '/home/val/Projects/next-app',
+  // outputFileTracingRoot removed for Vercel portability
   
   // Compression
   compress: true,
